@@ -315,7 +315,7 @@ local Stats = Services.Stats
 
 local Device_Mobile = UserInputService.TouchEnabled or false
 
-local Game_Name_MarketPlaceService = "Tha Bronx 3 🐍"
+local Game_Name_MarketPlaceService = "THA BRONX 3"
 
 local Mouse = LocalPlayer:GetMouse()
 local Move_Mouse_Function = mousemoverel
